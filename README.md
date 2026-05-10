@@ -22,5 +22,6 @@ It allows users to manage teams and player information.
 Course: CSE103 – Structured Programming  
 University: East West University  
 
-## 👨‍💻 Author
-Md. Fahim Rahman
+## 👨‍💻 Authors
+- Md. Fahim Rahman
+- Tasnim Ahmed Raisa
